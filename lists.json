@@ -1,0 +1,16 @@
+{
+  "version": "2026-12-17_21-06",
+  "generated_at": "2026-12-17T21:06:39Z",
+  "base_url": "https://raw.githubusercontent.com/OWNER/REPOSITORY/main",
+  "categories": [],
+  "domain_lists": [
+    {
+      "id": "forkozz",
+      "name_ru": "Forkozz",
+      "file": "forkozz.lst",
+      "count": 51,
+      "default_on": false,
+      "kind": "domains"
+    }
+  ]
+}
