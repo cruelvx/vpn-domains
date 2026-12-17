@@ -10,7 +10,8 @@
       "file": "forkozz.lst",
       "count": 51,
       "default_on": false,
-      "kind": "domains"
+      "kind": "domains",
+      "source_name": "VPN Domains"
     }
   ]
 }
